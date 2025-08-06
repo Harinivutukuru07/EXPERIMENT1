@@ -1,0 +1,10 @@
+with open('c:\\Users\\hp\\Documents\\weather_modeling\\input.txt', 'r') as f:
+    line = f.readline()
+    a, b, c = map(float, line.split())
+    d = b**2 - 4*a*c
+    if d >= 0:
+        r1 = (-b + d**0.5)/(2*a)
+        r2 = (-b - d**0.5)/(2*a)
+        print(f"Roots for {a}x^2 + {b}x + {c}: {r1}, {r2}")
+    else:
+        print(f"Complex roots for {a}x^2 + {b}x + {c}")
